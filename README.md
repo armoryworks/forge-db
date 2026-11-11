@@ -58,7 +58,7 @@ Prerequisites:
 - **.NET 10 SDK.**
 - **[stripe/pg-schema-diff](https://github.com/stripe/pg-schema-diff)** — the diff engine (MIT, no
   account). It publishes **no prebuilt binaries**, so install via either:
-  - `go install github.com/stripe/pg-schema-diff/cmd/pg-schema-diff@v1.0.5` (the pinned version), or
+  - `go install github.com/stripe/pg-schema-diff/cmd/pg-schema-diff@v1.0.9` (the pinned version), or
   - `brew install pg-schema-diff`.
 
   Make sure it's on `PATH` (e.g. `$(go env GOPATH)/bin`) or set `PG_SCHEMA_DIFF_BIN`.

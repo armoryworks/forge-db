@@ -4,10 +4,9 @@
 # setup. Used by forge-deploy as a pre-update step (backup -> apply -> swap app).
 
 # ── Stage 1: pg-schema-diff (the diff/apply engine) ────────────────────────────
-FROM golang:1.26-bookworm AS pgsd
-# Go 1.26 matches the forge-api schema-drift-check workflow; pg-schema-diff v1.0.5
-# requires Go >= 1.25.5. MIT, no account.
-RUN go install github.com/stripe/pg-schema-diff/cmd/pg-schema-diff@v1.0.5
+FROM golang:1.27-bookworm AS pgsd
+# pg-schema-diff v1.0.9 requires Go >= 1.25.5. MIT, no account.
+RUN go install github.com/stripe/pg-schema-diff/cmd/pg-schema-diff@v1.0.9
 # -> /go/bin/pg-schema-diff
 
 # ── Stage 2: build the Forge.Db CLI ────────────────────────────────────────────

@@ -68,5 +68,6 @@ public class HarnessUnitTests
         Assert.Contains("Username=postgres", conn);
         Assert.Contains("Password=scratch", conn);
         Assert.Contains("SSL Mode=Disable", conn);
+        Assert.Contains("GSS Encryption Mode=Disable", conn);
     }
 }

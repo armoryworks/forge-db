@@ -17,7 +17,7 @@ public static class DbUrl
         var port = u.Port > 0 ? u.Port : 5432;
 
         var sb = new System.Text.StringBuilder();
-        sb.Append($"Host={u.Host};Port={port};Database={db};Username={user};Password={pass}");
+        sb.Append($"Host={u.Host};Port={port};Database={db};Username={user};Password={pass};GSS Encryption Mode=Disable");
 
         var ssl = QueryValue(u.Query, "sslmode");
         if (!string.IsNullOrEmpty(ssl)) sb.Append($";SSL Mode={MapSsl(ssl)}");
